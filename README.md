@@ -26,7 +26,7 @@ The source of the portfolio site at https://sherifazb.github.io/. A repository n
 | --- | --- | --- |
 | 01 | RFM Customer Segmentation | [SherifAzb/RFM](https://github.com/SherifAzb/RFM) |
 | 02 | TheLook E-commerce Analytics in Excel | [TheLook_eCommerce_Analytics](https://github.com/SherifAzb/TheLook_eCommerce_Analytics) |
-| 03 | Vodafone Customer Churn | card links to `Customer-Churn-Analysis-Report-Vodafone`, which does not exist; the account has [Vodafone_Qatar](https://github.com/SherifAzb/Vodafone_Qatar) |
+| 03 | Vodafone Customer Churn | the card links to `Customer-Churn-Analysis-Report-Vodafone`, a repository name that does not exist in this account |
 | 04 | Banque Misr Financial Analysis | [Customer-Churn-Analysis-Report-Banque-Misr](https://github.com/SherifAzb/Customer-Churn-Analysis-Report-Banque-Misr) |
 | 05 | Uber Ride-Sharing Analysis | [uber](https://github.com/SherifAzb/uber) |
 | 06 | HR Attrition Analysis | [HR_Attrition_dataset](https://github.com/SherifAzb/HR_Attrition_dataset) |
@@ -39,6 +39,8 @@ The source of the portfolio site at https://sherifazb.github.io/. A repository n
 | 13 | Banking Customer and Operations Analytics | [Banking-Customer-Operations-Analytics](https://github.com/SherifAzb/Banking-Customer-Operations-Analytics) |
 
 Several cards also carry a link to the post about that project on LinkedIn. No card links to a live demo; the only live page here is the portfolio itself.
+
+Card 03 is the one GitHub button that does not resolve. The account does have [Vodafone_Qatar](https://github.com/SherifAzb/Vodafone_Qatar), a Power BI report on Vodafone Qatar's operations and digital performance from 2021 to 2023, which covers operations and digital performance rather than the churn capstone the card describes.
 
 ## Files
 
