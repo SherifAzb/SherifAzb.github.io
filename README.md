@@ -40,7 +40,7 @@ The source of the portfolio site at https://sherifazb.github.io/. A repository n
 
 Several cards also carry a link to the post about that project on LinkedIn. No card links to a live demo; the only live page here is the portfolio itself.
 
-Card 03 is the one GitHub button that does not resolve. The account does have [Vodafone_Qatar](https://github.com/SherifAzb/Vodafone_Qatar), a Power BI report on Vodafone Qatar's operations and digital performance from 2021 to 2023, which covers operations and digital performance rather than the churn capstone the card describes.
+Card 03 is the one GitHub button that does not resolve. The account does have [Vodafone_Qatar](https://github.com/SherifAzb/Vodafone_Qatar), a Power BI report on Vodafone Qatar from 2021 to 2023, which is a different project from the churn capstone the card describes.
 
 ## Files
 
